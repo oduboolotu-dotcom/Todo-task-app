@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>lock-in</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #0d1a2e;
+        color: white;
+        padding: 30px;
+      }
+      h1 {color: #c8972a;}
+      input {
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: none;
+        width: 280px;
+        font-size: 14px;
+      }
+      button{
+        padding: 8px 18px;
+        background: #c8972a;
+        color: #0d1a2e;
+        border: none;
+        border-radius: 6px;
+        font-weight: 700;
+        cursor: pointer;
+        margin-left: 8px;
+      }
+      ul{ list-style: none; padding: 0; margin-top: 16px;}
+      li {
+        padding: 10px 14px;
+        background: #12243a;
+        border-radius: 8px;
+        margin-bottom: 8px;
+        cursor: pointer;
+      }
+      li.done{
+        text-decoration: line-through;
+        color: #555;
+      }
+    </style>  
+</head>
+<body>
+  <h1>My Task List</h1>
+
+  <input type="text" id="task-input" placeholder="Enter a task...">
+  <button id="add-btn">Add Task</button>
+
+  <p id="count"></p>
+  <ul id="task-list"></ul>
+  <script src="script.js" defer></script>
+</body>
+</html>
